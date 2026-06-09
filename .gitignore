@@ -1,0 +1,21 @@
+# dependencies & builds
+node_modules/
+dist/
+build/
+.cache/
+managed_components/
+.vite/
+coverage/
+# esp-idf
+sdkconfig.old
+*.bin
+*.elf
+*.map
+# python
+__pycache__/
+*.pyc
+# env & os
+.env
+.env.local
+.DS_Store
+*.log
